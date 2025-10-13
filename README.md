@@ -91,7 +91,7 @@ This prototype uses Multilayer Perceptrons (MLP).
   std::vector<Affine2Vector> output =
   DeepNeuralNetwork\_aff(Inputs, ".../weights.txt", ".../biases.txt");
 ```
-* TIPS: If you are planning to do NNCSystem verification put uncertainty as variable with null derivative and describe them as initial states
+* TIPS: If you are planning to do NNCSystem verification put uncertainties as variables with null derivatives and describe them as initial states
 
 Here, Inputs is a vector of affine forms (std::vector<Affine2Vector>), each corresponding to one input of the neural network.
 
