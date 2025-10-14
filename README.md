@@ -102,6 +102,10 @@ Here, Inputs is a vector of affine forms (std::vector<Affine2Vector>), each corr
     yinit[6] = Interval(5.85,6);  //Uncertainty on control
 ```
 
+A simple example of reachability analysis for NNCSystem is provided in Nonlinearcar_simple.zip
+
+**Please copy in your source code of Dynibex the provided file: ibex_Expr.h**
+
 ****************
 Image: Reachable tube of a nonlinear car model driven by a Neural Network in closed loop using Dynibex
 <p align="center">
@@ -110,9 +114,6 @@ Image: Reachable tube of a nonlinear car model driven by a Neural Network in clo
 
 ****************
 ## Summary of the approach
-A simple example of reachability analysis for NNCSystem is provided in Nonlinearcar_simple.zip
-
-**Please copy in your source code of Dynibex the provided file: ibex_Expr.h**
 
 # Reachability Analysis of NNCS with Activation Functions
 
