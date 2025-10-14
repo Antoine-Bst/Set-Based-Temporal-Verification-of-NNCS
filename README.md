@@ -105,7 +105,7 @@ Here, Inputs is a vector of affine forms (std::vector<Affine2Vector>), each corr
 ****************
 Image: Reachable tube of a nonlinear car model driven by a Neural Network in closed loop using Dynibex
 <p align="center">
-  <img src="NonlinearcarNNCS.png" alt="Nonlinear car NNCS" width="70%">
+  <img src="NonlinearcarNNCS1.png" alt="Nonlinear car NNCS" width="70%">
 </p>
 
 ****************
