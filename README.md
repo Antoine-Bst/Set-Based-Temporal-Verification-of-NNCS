@@ -91,6 +91,7 @@ This prototype uses Multilayer Perceptrons (MLP).
   std::vector<Affine2Vector> output =
   DeepNeuralNetwork\_aff(Inputs, ".../weights.txt", ".../biases.txt");
 ```
+Here, Inputs is a vector of affine forms (std::vector<Affine2Vector>), each corresponding to one input of the neural network.
 * TIPS: If you are planning to do NNCSystem verification put uncertainties as variables with null derivatives and describe them as initial states
 ```
     yinit[0] = Interval(0,0.05);  //x
@@ -100,9 +101,6 @@ This prototype uses Multilayer Perceptrons (MLP).
     yinit[5] = Interval(0);  //theta_ref
     yinit[6] = Interval(5.85,6);  //Uncertainty on control
 ```
- 
-Here, Inputs is a vector of affine forms (std::vector<Affine2Vector>), each corresponding to one input of the neural network.
-
 
 ****************
 Image: Reachable tube of a nonlinear car model driven by a Neural Network in closed loop using Dynibex
